@@ -27,9 +27,9 @@
         <h2>⚽ 足球世界</h2>
     </header>
     <nav>
-        <a href=" ">首页</a >
-        <a href="rule.html" class="active">比赛规则</a >
-        <a href="match.html">赛事球星</a >
+        <a href="作业 ">首页</a >
+        <a href="2" class="active">比赛规则</a >
+        <a href="3">赛事球星</a >
     </nav>
     <div class="container">
         <div class="title">
